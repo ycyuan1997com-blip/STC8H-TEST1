@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m platformio run -e stc8_sdcc)",
+      "Bash(rm -rf build)",
+      "Bash(python -m platformio run -e stc8h2k12u)"
+    ]
+  }
+}
